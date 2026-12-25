@@ -1,35 +1,19 @@
 # A Little Something for Sosie ✨
 
-A small, interactive birthday experience made for Esosa.
+A playful, responsive birthday experience made for Esosa.
 
 ## Run locally
-
-Open `index.html` in a browser, or serve the folder with a local static server:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+Open `index.html` or run `python -m http.server 8000` and visit `http://localhost:8000`.
 
 ## Deploy with GitHub Pages
+In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select `main` and `/ (root)`, then save.
-4. Wait for GitHub Pages to publish the site.
+## Experience features
+- Nine full-screen slides with automatic timed progression, plus manual Back/Next controls.
+- Per-slide timing, a visible countdown, and a pause/resume control.
+- The six photoshoot pictures are spread across the welcome, birthday reveal, gallery moment, appreciation, funny, letter and finale slides rather than collected into one gallery.
+- The childhood photo has its own scrapbook-style throwback moment.
+- Tap-to-enlarge photos, hidden birthday notes, and interactive candles.
+- Keyboard navigation, mobile swipe gestures, reduced-motion support and offline caching.
 
-## Photos
-
-All photos are stored locally in `assets/images/`. The six photoshoot images appear in the gallery. The separately labelled `childhood picture.jpg` is featured in its own throwback slide.
-
-## Features
-
-- Nine full-screen slides with transitions, progress, Back and Next controls.
-- Keyboard navigation and mobile swipe gestures.
-- Tap-to-expand photo gallery.
-- Hidden birthday notes and interactive candles.
-- Optional, original ambient tones generated in the browser (no external audio stream).
-- Responsive layout and reduced-motion support.
-
-The soundtrack is opt-in: tap **Sound off** in the top-right corner to turn it on. Browsers require a user gesture before audio can play.
+The optional ambient soundtrack is generated in the browser. Tap **Sound off** to enable it after the page has loaded.
