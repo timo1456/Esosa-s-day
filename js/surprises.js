@@ -11,7 +11,7 @@
     candle.classList.add("is-out");
     const remaining=candles.filter(c=>!c.classList.contains("is-out")).length;
     message.textContent=remaining?remaining+" little candle"+(remaining===1?"":"s")+" left. Keep going!":"All out! Your wish is on its way. ✨";
-    if(!remaining){wish.classList.add("show");showToast("Make sure you wished for something good. ♡");}
+    if(!remaining){wish.classList.add("show");showToast("Make sure you wished for something good. ♡");setTimeout(()=>window.BirthdayNavigation?.next(),700);}
   }));
   window.BirthdaySurprises={showToast};
 })();
