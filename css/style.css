@@ -39,3 +39,9 @@ button:focus-visible,a:focus-visible{outline:3px solid #c98ba2;outline-offset:4p
  .finale-layout{flex-direction:column;gap:8px;text-align:center}.finale-copy-wrap h2{font-size:clamp(42px,11vw,65px);margin-bottom:9px}.finale-copy{font-size:11px;margin-bottom:8px}.finale-signature{font-size:13px;margin-bottom:9px}.finale-photo{width:clamp(105px,30vw,145px);height:clamp(125px,19vh,155px);padding:6px 6px 22px}.finale-photo figcaption{font-size:9px;bottom:6px}.finale-foot{font-size:7px;margin-top:8px!important}.replay-button{padding:10px 16px}
 }
 @media(max-height:700px) and (min-width:701px){.intro-photo{height:230px}.reveal-photo{height:250px}.love-photo-wrap{height:260px}.funny-photo{height:230px}.letter-photo{height:220px}.letter-paper{padding:18px 25px}.letter-paper p{font-size:12px;margin-bottom:7px}.finale-photo{height:240px}}
+
+
+/* Gentle swipe guidance for touch navigation. */
+.swipe-hint{position:absolute;z-index:4;left:50%;bottom:9px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(201,139,162,.18);border-radius:30px;background:rgba(255,250,247,.78);color:#a48e9b;font-size:9px;letter-spacing:.025em;white-space:nowrap;pointer-events:none;animation:swipe-pulse 2.4s ease-in-out infinite;backdrop-filter:blur(8px)}.swipe-arrows{font:700 17px var(--font);color:#c47d99;line-height:1}@keyframes swipe-pulse{0%,100%{opacity:.7}50%{opacity:1}}
+@media(min-width:701px){.swipe-hint{bottom:8px;font-size:8px;opacity:.65}}
+@media(prefers-reduced-motion:reduce){.swipe-hint{animation:none}}
